@@ -1,0 +1,164 @@
+.ext-poly-ctrl {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+}
+
+.ext-poly-toggle {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.ext-poly-toggle:hover {
+  background: #f3f4f6;
+}
+
+.ext-poly-panel {
+  margin-top: 6px;
+  width: 280px;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: calc(100vh - 340px);
+  min-height: 220px;
+}
+
+.ext-poly-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ext-poly-close {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.ext-poly-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ext-poly-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ext-poly-refresh {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+  cursor: pointer;
+  color: #374151;
+}
+
+.ext-poly-refresh:hover {
+  background: #e5e7eb;
+}
+
+.ext-poly-body label {
+  font-weight: 600;
+  font-size: 11px;
+  color: #374151;
+}
+
+.ext-poly-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+
+.ext-poly-body select,
+.ext-poly-body textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.ext-poly-output {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px !important;
+  background: #f9fafb;
+}
+
+.ext-poly-extract {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ext-poly-extract:hover {
+  background: #1d4ed8;
+}
+
+.ext-poly-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.ext-poly-copy,
+.ext-poly-download {
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 6px;
+  font-weight: 600;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ext-poly-copy:hover,
+.ext-poly-download:hover {
+  background: #e5e7eb;
+}
+
+.ext-poly-status {
+  font-size: 11px;
+  min-height: 14px;
+}
+
+.ext-poly-body input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* mengalahkan gaya hover tombol bawaan peta */
+.ext-poly-ctrl .ext-poly-panel button.ext-poly-extract:not(:disabled):hover {
+  background: #1d4ed8;
+  color: #ffffff;
+}

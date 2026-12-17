@@ -1,0 +1,8 @@
+{
+  "id": "iup-watch",
+  "name": "Pantau IUP",
+  "version": "0.7.7",
+  "entry": "dist/index.js",
+  "description": "Bandingkan citra Sentinel-2 terbaru dengan baseline semester atau tahun untuk tiap IUP, lalu tandai IUP yang ada bukaan baru atau melewati batas sebagai titik cek lapangan.",
+  "style": "dist/style.css"
+}

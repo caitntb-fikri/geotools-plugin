@@ -1,0 +1,8 @@
+{
+  "id": "cetak-peta",
+  "name": "Cetak Peta",
+  "version": "1.0.1",
+  "entry": "dist/index.js",
+  "description": "Cetak peta GeoPDF format layout Inspektur Tambang dari atribut KML/layer dan citra yang tampil di layar (data raster atau tangkapan tampilan peta). Sumber citra diisi manual.",
+  "style": "dist/style.css"
+}

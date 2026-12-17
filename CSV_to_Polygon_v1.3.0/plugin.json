@@ -1,0 +1,7 @@
+{
+  "id": "csv-to-polygon",
+  "name": "CSV to Polygon",
+  "version": "1.3.0",
+  "entry": "index.js",
+  "style": "style.css"
+}

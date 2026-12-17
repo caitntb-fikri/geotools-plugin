@@ -1,0 +1,8 @@
+{
+  "id": "multi-dem-profile",
+  "name": "Multi-DEM Profile",
+  "version": "1.7.0",
+  "entry": "dist/index.js",
+  "description": "Profil melintang otomatis dari layer DEM yang tampil (urut seperti panel Layers), ditambah terrain bawaan saat mode terrain aktif.",
+  "style": "dist/style.css"
+}

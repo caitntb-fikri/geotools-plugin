@@ -1,0 +1,8 @@
+{
+  "id": "dem-contour",
+  "name": "Kontur DEM",
+  "version": "0.1.1",
+  "entry": "dist/index.js",
+  "description": "Garis kontur dari DEM dengan label elevasi, kontur indeks, dan ekspor DXF/GeoJSON.",
+  "style": "dist/style.css"
+}

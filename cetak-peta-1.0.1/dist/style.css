@@ -1,0 +1,33 @@
+.gl-bk { display: flex; flex-direction: column; gap: 12px; padding: 12px; font-size: 13px; color: hsl(var(--foreground)); }
+.gl-bk section { display: flex; flex-direction: column; gap: 8px; border: 1px solid hsl(var(--border)); border-radius: 8px; padding: 10px; }
+.gl-bk h4 { margin: 0; font-size: 13px; font-weight: 700; }
+.gl-bk p { margin: 0; }
+.gl-bk p:empty { display: none; }
+.gl-bk label { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.gl-bk input, .gl-bk select, .gl-bk button, .gl-bk textarea { box-sizing: border-box; max-width: 100%; min-width: 0; padding: 5px 7px; border: 1px solid hsl(var(--border)); border-radius: 5px; background: hsl(var(--background)); color: inherit; font: inherit; }
+.gl-bk button { cursor: pointer; }
+.gl-bk button:disabled { opacity: 0.5; cursor: default; }
+.gl-bk button.ln-primary { background: #047857; border-color: #047857; color: #fff; font-weight: 600; }
+.gl-bk button[aria-pressed="true"] { background: #047857; border-color: #047857; color: #fff; font-weight: 600; }
+.gl-bk .ln-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.gl-bk .ln-buttons button { flex: 1 1 auto; }
+.gl-bk .ln-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 8px; align-items: end; }
+.gl-bk label.ln-check { flex-direction: row; align-items: center; gap: 8px; }
+.gl-bk .ln-hint { opacity: 0.75; font-size: 12px; }
+.gl-bk .ln-error { color: #dc2626; }
+.gl-bk table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 12px; }
+.gl-bk td, .gl-bk th { border-bottom: 1px solid hsl(var(--border)); padding: 3px 2px; text-align: left; }
+.gl-bk select[size] { padding: 2px; }
+.gl-bk .bk-list { height: 190px; }
+.gl-bk .bk-progress { height: 8px; border-radius: 4px; background: hsl(var(--border)); overflow: hidden; }
+.gl-bk .bk-progress > div { height: 100%; width: 0; background: #047857; transition: width .2s; }
+.gl-bk .ln-warn { color: #b45309; }
+.gl-bk .bk-head { font-weight: 600; font-size: 12px; margin: 8px 0 2px; }
+.gl-bk .bk-row { display: flex; align-items: center; gap: 4px; padding: 2px 0; flex-wrap: wrap; }
+.gl-bk .bk-name { flex: 1 1 100%; min-width: 0; word-break: break-word; }
+.gl-bk .bk-mini { width: 28px; padding: 2px 0; }
+.gl-bk .bk-color { width: 32px; height: 24px; padding: 0; }
+.gl-bk .bk-op { width: 80px; }
+.gl-bk .bk-band { max-width: 150px; }
+.gl-bk [hidden] { display: none !important; }
+/*$vite$:1*/

@@ -1,0 +1,8 @@
+{
+  "id": "dem-relief",
+  "name": "Relief Hillshade",
+  "version": "0.1.1",
+  "entry": "dist/index.js",
+  "description": "Buat peta relief berwarna dengan bayangan dari DEM: pilihan gaya, arah matahari, unduh GeoTIFF dan peta PNG berlegenda.",
+  "style": "dist/style.css"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "s2dr4-titik",
+  "name": "S2DR4 Titik",
+  "version": "1.2.3",
+  "entry": "dist/index.js",
+  "description": "Pilih titik dan tanggal di peta, buat notebook Colab (SEN2SR 2,5 m atau S2DR4 1 m) yang sudah terisi, lalu muat TIF hasilnya kembali ke peta.",
+  "style": "dist/style.css"
+}

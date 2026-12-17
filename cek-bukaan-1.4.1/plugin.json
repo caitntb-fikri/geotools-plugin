@@ -1,0 +1,8 @@
+{
+  "id": "cek-bukaan",
+  "name": "Cek Bukaan",
+  "version": "1.4.1",
+  "entry": "dist/index.js",
+  "description": "Cek bukaan lahan per perusahaan dari KML IUP/WIUP memakai citra Sentinel-2 (isi awan dari citra terbersih), keluaran layar, GeoTIFF, dan GeoPDF format Inspektur Tambang.",
+  "style": "dist/style.css"
+}
