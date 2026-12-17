@@ -1,0 +1,5 @@
+.gl-watershed { display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+.gl-watershed label { display: flex; flex-direction: column; gap: 4px; }
+.gl-watershed input, .gl-watershed button { padding: 6px; border: 1px solid #888; border-radius: 4px; }
+.gl-watershed button { cursor: pointer; }
+.gl-watershed button:disabled { opacity: 0.5; cursor: default; }
