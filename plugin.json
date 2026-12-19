@@ -1,0 +1,8 @@
+{
+  "id": "gee-komposit-s2",
+  "name": "GEE Komposit S2",
+  "version": "1.0.0",
+  "entry": "dist/index.js",
+  "description": "Tentukan area (tampilan layar, titik, atau poligon KML/GeoJSON) dan periode, buat notebook Colab untuk komposit Sentinel-2 bebas awan lewat Google Earth Engine (Cloud Score+), lalu muat TIF hasilnya kembali ke peta.",
+  "style": "dist/style.css"
+}
