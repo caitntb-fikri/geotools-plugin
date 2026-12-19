@@ -1,0 +1,8 @@
+{
+  "id": "gee-komposit-s2",
+  "name": "GEE Komposit S2",
+  "version": "1.1.1",
+  "entry": "dist/index.js",
+  "description": "Pilih poligon dari file KML/GeoJSON (filter komoditas, kabupaten), gambar poligon, atau titik + lebar x tinggi; buat notebook Colab komposit Sentinel-2 bebas awan lewat Google Earth Engine (Cloud Score+) dengan band tanggal sumber piksel, lalu muat TIF hasilnya kembali ke peta.",
+  "style": "dist/style.css"
+}
