@@ -1,0 +1,29 @@
+.gl-nasadem { display: flex; flex-direction: column; gap: 12px; padding: 12px; font-size: 13px; color: hsl(var(--foreground)); }
+.gl-nasadem section { display: flex; flex-direction: column; gap: 8px; border: 1px solid hsl(var(--border)); border-radius: 8px; padding: 10px; }
+.gl-nasadem div[data-id] { display: flex; flex-direction: column; gap: 8px; }
+.gl-nasadem h4 { margin: 0; font-size: 13px; font-weight: 700; }
+.gl-nasadem p { margin: 0; }
+.gl-nasadem p:empty { display: none; }
+.gl-nasadem label { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.gl-nasadem input, .gl-nasadem select, .gl-nasadem button { box-sizing: border-box; max-width: 100%; min-width: 0; padding: 5px 7px; border: 1px solid hsl(var(--border)); border-radius: 5px; background: hsl(var(--background)); color: inherit; font: inherit; }
+.gl-nasadem button { cursor: pointer; }
+.gl-nasadem button:disabled { opacity: 0.5; cursor: default; }
+.gl-nasadem button.nd-primary { background: #0b5cad; border-color: #0b5cad; color: #fff; font-weight: 600; }
+.gl-nasadem .nd-buttons { display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px; }
+.gl-nasadem .nd-buttons button { flex: 1 1 auto; }
+.gl-nasadem .nd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: end; }
+.gl-nasadem label.nd-check { flex-direction: row; align-items: center; gap: 8px; }
+.gl-nasadem .nd-hint { opacity: 0.75; font-size: 12px; }
+.gl-nasadem .nd-info { font-weight: 600; }
+.gl-nasadem .nd-error { color: #dc2626; }
+.gl-nasadem .nd-warning { border-left: 3px solid #d97706; padding-left: 8px; }
+.gl-nasadem table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.gl-nasadem td { border-bottom: 1px solid hsl(var(--border)); padding: 3px 2px; text-align: left; vertical-align: top; }
+.gl-nasadem td + td { text-align: right; overflow-wrap: anywhere; }
+.gl-nasadem [hidden] { display: none !important; }
+
+.nd-draw, .nd-outline { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; overflow: hidden; }
+.nd-draw polygon, .nd-draw polyline { fill: rgba(11, 92, 173, 0.15); stroke: #0b5cad; stroke-width: 2.5; }
+.nd-draw circle { fill: #fff; stroke: #0b5cad; stroke-width: 2; }
+.nd-outline path { fill: none; stroke: #e11d48; stroke-width: 2; stroke-dasharray: 7 4; }
+/*$vite$:1*/
