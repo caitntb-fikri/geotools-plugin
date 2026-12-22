@@ -1,0 +1,7 @@
+{
+ "id": "edit-dem",
+ "name": "Edit DEM",
+ "version": "0.1.0",
+ "entry": "dist/index.js",
+ "description": "Edit DEM bertahap: terrain filter, bumps/pits, median/clamp, fill from edges"
+}
