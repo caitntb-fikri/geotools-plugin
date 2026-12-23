@@ -1,0 +1,7 @@
+{
+ "id": "desain-pit",
+ "name": "Desain Pit",
+ "version": "0.3.0",
+ "entry": "dist/index.js",
+ "description": "Desain pit bench mengikuti topografi: DTM desain, garis crest/toe DXF, volume"
+}
